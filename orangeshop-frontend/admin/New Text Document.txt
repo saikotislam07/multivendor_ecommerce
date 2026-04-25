@@ -1,0 +1,13 @@
+admin@gmail.com
+123456
+seller@gmail.com
+123456
+buyer@gmail.com
+123456
+rouf@gmail.com
+123456
+roufseller@gmail.com
+123456
+http://localhost/orange/orangeshop-frontend/index.php
+
+http://localhost/orange/orangeshop-frontend/auth/login.php
